@@ -1,0 +1,29 @@
+{
+  "name": "notes",
+  "version": "1.1.1",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "prettier": "npx prettier src --check",
+    "lint": "npx eslint src",
+    "format": "npm run lint -- --fix && npm run prettier -- --write",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "npm run lint && npm run prettier"
+  },
+  "dependencies": {
+    "@fontsource-variable/roboto-mono": "^5.2.9",
+    "@hackernoon/pixel-icon-library": "^1.1.0",
+    "file-saver": "^2.0.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.25.1",
+    "eslint": "^9.25.1",
+    "eslint-config-prettier": "^10.1.2",
+    "globals": "^16.0.0",
+    "prettier": "^3.5.3",
+    "vite": "^8.0.13"
+  },
+  "license": "GPL-3.0-only"
+}
